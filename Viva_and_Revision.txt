@@ -1,0 +1,64 @@
+CLASS X COMPUTER APPLICATIONS (165) | VIVA + PRACTICAL REVISION
+Session 2026-27
+
+VIVA QUESTIONS WITH SHORT ANSWERS
+1. What is the Internet? A worldwide network of interconnected computer networks.
+2. What is WWW? A collection of linked web pages accessed through the Internet.
+3. What is a web browser? Software used to open and view web pages.
+4. What is a web server? A system that stores or delivers web content to clients.
+5. What is a website? A collection of related web pages under a common domain.
+6. What is HTML? HyperText Markup Language, used to structure web pages.
+7. What is a tag? Markup written inside angle brackets to define an HTML element.
+8. What are HTML attributes? Extra information written in an element's start tag.
+9. What is the use of <br>? It inserts a line break.
+10. What is the use of <hr>? It creates a thematic horizontal break.
+11. Difference between <ol> and <ul>? Ordered lists are numbered/lettered; unordered lists use bullets.
+12. What is the use of <img>? It embeds an image.
+13. What is alt in img? Alternative text describing the image.
+14. What is a hyperlink? A clickable link to another page, file or location.
+15. Which tag creates a hyperlink? <a>.
+16. What is the use of href? It specifies the link destination.
+17. What is a table row tag? <tr>.
+18. Difference between colspan and rowspan? They make a cell span columns or rows.
+19. What is an HTML form? A section that collects user input.
+20. Name form controls. Textbox, radio button, checkbox, password field, list and combo box.
+21. What is CSS? Cascading Style Sheets, used to style web pages.
+22. What is an inline style sheet? CSS written in an element's style attribute.
+23. What is an internal style sheet? CSS written inside a <style> element.
+24. What is an external style sheet? CSS stored in a separate .css file and linked to HTML.
+25. What is HTTP? A protocol used to transfer web resources.
+26. What is HTTPS? HTTP protected using encryption through TLS.
+27. What is FTP? File Transfer Protocol.
+28. What is SMTP? Simple Mail Transfer Protocol, used to send email.
+29. What is POP3? A protocol used to retrieve email.
+30. What is cyber ethics? Responsible and ethical behaviour while using digital technology.
+31. What is netiquette? Rules of polite and responsible online communication.
+32. What is plagiarism? Using another person's work or ideas without proper acknowledgement.
+33. What is the digital divide? The gap between people with and without access to digital technology.
+34. What is malware? Software designed to harm, disrupt or gain unauthorised access.
+35. What is spam? Unwanted bulk digital messages.
+
+PRACTICAL CHECKLIST
+- Create and save an HTML document with correct structure.
+- Use headings, paragraphs, bold, italic, underline, br, hr and comments.
+- Create ordered, unordered and description lists.
+- Insert an image with src, width, height and alt.
+- Create a table using table, tr, th and td; practise rowspan and colspan.
+- Create links using href, mailto and target.
+- Create a form with text, password, radio, checkbox, list and combo box.
+- Embed audio and video using controls.
+- Link an external CSS file and practise the listed CSS properties.
+- Practise a diagram-based page: reproduce the exact arrangement, text, table, image and formatting shown in the question.
+
+SAMPLE HTML PAGE STRUCTURE
+<!DOCTYPE html>
+<html>
+<head><title>My Page</title></head>
+<body>
+  <h1>Welcome</h1>
+  <p>This is my first web page.</p>
+</body>
+</html>
+
+EXAM TIP
+Read the diagram carefully first. Identify headings, paragraphs, lists, tables, links, images and formatting. Then write the HTML structure, save with .html extension, open in a browser and check the output.
